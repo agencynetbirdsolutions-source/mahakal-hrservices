@@ -1,53 +1,413 @@
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-350Q64GW84"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-350Q64GW84');
-</script>
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="LOTAS Photo Studio celebrates your personality with natural, expressive portraits and photographs of the moments you want to remember.">
-  <meta name="theme-color" content="#092b2d">
-  <title>LOTAS Photo Studio | Make Today a Memory</title>
-  <link rel="preload" as="image" href="lotas.jpg">
-  <style>
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; font-family: Arial, sans-serif; background: #fff; color: #163e39; }
-    .container { width: 100%; max-width: 960px; margin: 0 auto; }
-    .poster-link { display: block; text-decoration: none; }
-    .poster-link img { display: block; width: 100%; height: auto; border: 0; }
-    .poster-link:focus-visible { outline: 3px solid #667eea; outline-offset: -3px; }
-    .about { background: #eaf8f4; color: #163e39; text-align: center; padding: 28px 24px; margin-top: 20px; border-top: 3px solid #85eddb; }
-    .about h2 { margin: 0 0 12px; font-size: 18px; }
-    .about p { max-width: 900px; margin: auto; font-size: 13px; line-height: 1.8; }
-    .copyright { display: block; margin-top: 18px; font-size: 12px; }
-    @media (max-width: 600px) {
-      .about { padding: 24px 18px; margin-top: 12px; }
-      .about p { font-size: 13px; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LOTAS Photo Studio | Wedding, Event &amp; Album Photography Across India</title>
+<meta name="description" content="Wedding, pre-wedding, event and album photography across India. Best in business, memories for life. 24x7 support on WhatsApp. 10% off your first booking.">
+<meta name="theme-color" content="#f2f1ef">
+<meta property="og:title" content="LOTAS Photo Studio | Memories for life">
+<meta property="og:description" content="Wedding, event and album photography across India. 10% off your first booking.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23092b2d'/%3E%3Ccircle cx='32' cy='34' r='13' fill='none' stroke='%23d9a441' stroke-width='5'/%3E%3Crect x='22' y='14' width='20' height='7' rx='3' fill='%23d9a441'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f2f1ef; --card:#ffffff; --ink:#14201f; --muted:#5d6867; --line:#e1dfda;
+  --brand:#092b2d; --brand2:#0f4043; --gold:#d9a441; --wa:#25d366; --wa-dark:#1da851;
+  --radius:18px; --shadow:0 14px 40px rgba(9,43,45,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden;padding-bottom:env(safe-area-inset-bottom,0px)}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.12;letter-spacing:-.01em}
+.wrap{width:min(1160px,92%);margin-inline:auto}
+section{padding:84px 0}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* top phone banner */
+.banner{display:block;background:var(--brand);text-align:center}
+.banner img{margin:0 auto;width:100%;max-width:560px;height:auto}
+.bnfb{padding:26px 16px;color:#fff;background:linear-gradient(135deg,#092b2d,#1b5b5e)}
+.bnfb strong{display:block;font-family:Fraunces,serif;font-size:1.8rem;color:var(--gold)}
+.bnfb span{display:block;font-size:1.1rem;margin:4px 0 10px}
+.bnfb em{display:inline-block;font-style:normal;font-weight:700;background:var(--wa);color:#06361a;padding:9px 20px;border-radius:999px}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(242,241,239,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Fraunces',serif;font-size:1.25rem;font-weight:500}
+.logo b{font-weight:700;color:var(--brand2)}
+.logo svg{width:34px;height:34px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:600;font-size:1rem;border:2px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#06361a;box-shadow:0 10px 24px rgba(37,211,102,.35)}
+.btn-wa:hover{background:var(--wa-dark);color:#fff}
+.btn-offer{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(9,43,45,.3)}
+.btn-offer em{font-style:normal;background:var(--gold);color:var(--brand);padding:3px 10px;border-radius:999px;font-weight:700;font-size:.8rem}
+.btn-sm{padding:10px 20px;font-size:.92rem;background:var(--brand);color:#fff}
+.btn-sm:hover{background:var(--brand2)}
+.btn-ghost{border-color:var(--brand);color:var(--brand)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* hero */
+.hero{padding:56px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.tag{display:inline-block;font-size:.9rem;font-weight:600;color:var(--brand2);background:#e2ece9;padding:7px 16px;border-radius:999px;margin-bottom:20px}
+.hero h1{font-size:clamp(2.6rem,6vw,4.6rem);font-weight:700;color:var(--brand)}
+.hero h1 span{display:block;color:var(--gold)}
+.hero p.lead{font-size:1.2rem;color:var(--muted);margin:22px 0 26px;max-width:34em}
+.ticks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;margin-bottom:32px}
+.ticks li{display:flex;gap:10px;align-items:center;font-weight:500}
+.ticks li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:.8rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px}
+.hero-img{position:relative}
+.hero-img{background:linear-gradient(135deg,#092b2d,#1b5b5e 60%,#d9a441);border-radius:28px}.hero-img img{width:100%;aspect-ratio:10/11;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
+.hero-img::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:2px solid var(--gold);border-radius:28px;z-index:-1}
+.hero-img .chip{position:absolute;left:-14px;bottom:28px;background:#fff;padding:12px 20px;border-radius:14px;box-shadow:var(--shadow);font-weight:600;animation:float 4s ease-in-out infinite}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
+.trust div{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+.trust strong{display:block;font-family:'Fraunces',serif;font-size:1.15rem;color:var(--brand)}
+.trust span{color:var(--muted);font-size:.95rem}
+
+/* section heads */
+.head{max-width:620px;margin-bottom:40px}
+.head h2{font-size:clamp(2rem,4vw,3rem);color:var(--brand)}
+.head p{color:var(--muted);margin-top:10px;font-size:1.08rem}
+
+/* services */
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.svc{background:linear-gradient(135deg,#092b2d,#1b5b5e 60%,#d9a441)!important;position:relative;display:block;border-radius:var(--radius);overflow:hidden;aspect-ratio:4/5;background:var(--brand);box-shadow:var(--shadow)}
+.svc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.svc::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(9,43,45,.92))}
+.svc:hover img{transform:scale(1.08)}
+.svc div{position:absolute;left:18px;right:18px;bottom:18px;z-index:2;color:#fff}
+.svc h3{font-size:1.25rem;font-weight:500;margin-bottom:6px}
+.svc span{font-size:.9rem;color:var(--gold);font-weight:600}
+
+/* plan */
+.plan{background:var(--card)}
+.plan-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.plan-grid img{border-radius:28px;aspect-ratio:4/3;object-fit:cover;width:100%;box-shadow:var(--shadow)}
+.plan h2{font-size:clamp(2rem,4vw,3rem);color:var(--brand);margin-bottom:12px}
+.plan p{color:var(--muted);margin-bottom:20px}
+.plan ul{list-style:none;margin-bottom:28px;display:grid;gap:12px}
+.plan li{display:flex;gap:12px;font-weight:500}
+.plan li::before{content:"";flex:none;width:10px;height:10px;margin-top:9px;border-radius:50%;background:var(--gold)}
+
+/* why */
+.grid4.why{grid-template-columns:repeat(4,1fr)}
+.why .box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;transition:transform .25s,box-shadow .25s}
+.why .box:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.why h3{font-size:1.25rem;color:var(--brand);margin-bottom:8px}
+.why p{color:var(--muted);font-size:.97rem}
+.why a{display:inline-block;margin-top:12px;font-weight:600;color:var(--brand2);border-bottom:2px solid var(--gold)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:s}
+.step{background:var(--brand);color:#fff;border-radius:var(--radius);padding:34px 28px;position:relative;overflow:hidden}
+.step::before{counter-increment:s;content:counter(s);font-family:'Fraunces',serif;font-size:4.5rem;color:rgba(217,164,65,.28);position:absolute;right:20px;top:2px;line-height:1}
+.step h3{font-size:1.35rem;margin-bottom:8px;font-weight:500}
+.step p{color:#c9d9d6}
+
+/* big CTA */
+.big{position:relative;color:#fff;text-align:center;padding:110px 0;background:var(--brand) center/cover}
+.big::before{content:"";position:absolute;inset:0;background:rgba(9,43,45,.74)}
+.big .wrap{position:relative}
+.big h2{font-size:clamp(2.2rem,5vw,3.6rem);margin-bottom:14px}
+.big p{font-size:1.15rem;color:#d8e6e3;margin-bottom:30px}
+.big .cta-row{justify-content:center}
+.big .btn-offer{background:var(--gold);color:var(--brand)}
+.big .btn-offer em{background:var(--brand);color:#fff}
+
+/* policies */
+.pol{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.pol article{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.pol h3{font-size:1.2rem;color:var(--brand);margin-bottom:8px}
+.pol p,.pol li{color:var(--muted);font-size:.97rem}
+.pol ul{padding-left:18px;display:grid;gap:6px}
+.pol a{color:var(--brand2);font-weight:600;text-decoration:underline}
+
+/* marquee */
+.marquee{background:var(--brand);color:#fff;overflow:hidden;padding:22px 0;white-space:nowrap}
+.track{display:inline-flex;gap:36px;animation:slide 28s linear infinite}
+.track span{font-family:'Fraunces',serif;font-size:1.5rem}
+.track i{color:var(--gold);font-style:normal}
+.mega{font-family:'Fraunces',serif;font-weight:700;font-size:clamp(3rem,13vw,10rem);text-align:center;color:#e7e4de;letter-spacing:.04em;line-height:1;padding:50px 0 0}
+
+/* footer */
+.ready{text-align:center;padding:64px 0 40px}
+.ready h2{font-size:clamp(2rem,4vw,2.8rem);color:var(--brand);margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:26px 0 96px}
+.foot{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:space-between;align-items:center;color:var(--muted);font-size:.93rem}
+.foot nav{display:flex;gap:22px;flex-wrap:wrap}
+.foot nav a:hover{color:var(--brand)}
+.up{width:38px;height:38px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center}
+
+/* floating WA */
+.fab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:60;display:flex;align-items:center;gap:10px;background:var(--wa);color:#06361a;font-weight:700;padding:14px 22px;border-radius:999px;box-shadow:0 12px 30px rgba(37,211,102,.5);animation:pulse 2.4s infinite}
+.fab svg{width:26px;height:26px}
+
+/* motion */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+.hero .tag,.hero h1,.hero .lead,.hero .ticks,.hero .cta-row,.hero-img{animation:rise .9s both}
+.hero h1{animation-delay:.1s}.hero .lead{animation-delay:.2s}.hero .ticks{animation-delay:.3s}.hero .cta-row{animation-delay:.4s}.hero-img{animation-delay:.25s}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes slide{to{transform:translateX(-50%)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6),0 12px 30px rgba(37,211,102,.5)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0),0 12px 30px rgba(37,211,102,.5)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0),0 12px 30px rgba(37,211,102,.5)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+/* responsive */
+@media(max-width:980px){
+  .hero-grid,.plan-grid{grid-template-columns:1fr}
+  .grid4,.grid4.why{grid-template-columns:repeat(2,1fr)}
+  .steps,.trust{grid-template-columns:1fr}
+  .pol{grid-template-columns:1fr}
+  .hero-img::before{display:none}
+}
+@media(max-width:560px){
+  section{padding:60px 0}
+  .ticks{grid-template-columns:1fr}
+  .grid4{gap:12px}
+  .svc h3{font-size:1rem}
+  .btn{width:100%}
+  .nav .btn-sm{width:auto}
+  .fab span{display:none}
+  .fab{padding:14px}
+}
+</style>
 </head>
 <body>
-  <main class="container">
-    <h1 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">LOTAS Photo Studio</h1>
-    <a class="poster-link" id="contact-link" href="https://wa.me/15554703730?text=Hey%2C%20%21%20W%40nt%20ten%25%20offf" aria-label="Contact LOTAS Photo Studio on WhatsApp">
-      <img src="lotas.jpg" alt="LOTAS Photo Studio. Capture your every moments. Instant reply. WhatsApp Now." width="1374" height="1145" fetchpriority="high">
+
+<!-- Phone banner (same image + WhatsApp link as before) -->
+<a class="banner" href="https://wa.me/15554703730?text=Hey%2C%20%21%20W%40nt%20ten%25%20offf" target="_blank" rel="noopener">
+  <img id="bn" src="lotas.jpg" alt="LOTAS Photo Studio. Capture your every moments. Instant reply. WhatsApp Now."
+       onerror="if(!this.dataset.t){this.dataset.t=1;this.src='https://mahakal-hrservices.vercel.app/lotas.jpg';}else{this.style.display='none';document.getElementById('bnfb').style.display='block';}">
+  <div id="bnfb" class="bnfb" style="display:none">
+    <strong>LOTAS Photo Studio</strong>
+    <span>Capture your every moment</span>
+    <em>Instant reply · WhatsApp Now · 10% OFF</em>
+  </div>
+</a>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="LOTAS Photo Studio home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#092b2d"/><circle cx="32" cy="34" r="13" fill="none" stroke="#d9a441" stroke-width="5"/><rect x="22" y="14" width="20" height="7" rx="3" fill="#d9a441"/></svg>
+      <span>LOTAS <b>Photo Studio</b></span>
     </a>
-  </main>
-  <footer class="about">
-    <h2>About LOTAS Photo Studio</h2>
-    <p>A great photograph starts with feeling comfortable. At LOTAS Photo Studio, we keep the focus on you: your personality, your favourite people, and the moments you want to remember. Whether it is a fresh portrait or a special get-together, we help turn the occasion into natural, expressive photographs you will love looking back on.</p>
-    <small class="copyright">&copy; <span id="year"></span> LOTAS Photo Studio</small>
-  </footer>
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+    <a class="btn btn-sm" href="https://wa.me/15554703730?text=Hey%2C%20%21%20W%40nt%20ten%25%20offf" target="_blank" rel="noopener">Book now</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="tag">Wedding, event &amp; album studio · Pan India</span>
+        <h1>Memories for life. <span>Best in business.</span></h1>
+        <p class="lead">Candid wedding photos, event coverage and premium albums, shot anywhere in India.</p>
+        <ul class="ticks">
+          <li>24x7 customer support</li>
+          <li>Always available to deliver</li>
+          <li>10% off first booking</li>
+          <li>Shoots all across India</li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-offer" href="https://wa.me/15554703730?text=Hey%2C%20%21%20W%40nt%20ten%25%20offf" target="_blank" rel="noopener"><em>10% OFF</em> Claim your offer</a>
+          <a class="btn btn-wa" href="https://wa.me/15554703730?text=Hey%2C%20%21%20W%40nt%20ten%25%20offf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-2c1.8 1 3.800 1.500 5.800 1.500 7 0 12.600-5.600 12.600-12.500S23 3 16 3zm0 22.800c-1.900 0-3.700-.5-5.200-1.400l-.4-.2-4.400 1.200 1.200-4.300-.3-.4a10.200 10.200 0 0 1-1.600-5.500C5.300 9.900 10.100 5.200 16 5.200s10.700 4.700 10.700 10.500S21.900 25.800 16 25.800zm5.800-7.600c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.200-.2.300-.8 1-1 1.200-.2.200-.4.200-.7.100a8.600 8.600 0 0 1-4.300-3.700c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.100-1.200 2.800s1.200 3.300 1.400 3.500c.2.200 2.400 3.700 5.800 5.100 2.100.9 3 1 4 .8.600-.1 1.900-.8 2.200-1.600.3-.8.300-1.400.2-1.600-.1-.2-.3-.3-.6-.4z"/></svg>
+            Book on WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img onerror="this.style.visibility='hidden'" src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?fm=jpg&q=70&auto=format&fit=crop&w=1000&h=1100" alt="Bride in a red saree and gold jewellery" width="1000" height="1100">
+        <div class="chip">Weddings · Events · Albums</div>
+      </div>
+    </div>
+    <div class="trust rv">
+      <div><strong>Top quality</strong><span>Pro cameras, careful editing</span></div>
+      <div><strong>Quick delivery</strong><span>Photos and albums on time</span></div>
+      <div><strong>24x7 support</strong><span>Reach us anytime on WhatsApp</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>What we shoot</h2>
+      <p>Tap any service to get a quote on WhatsApp.</p>
+    </div>
+    <div class="grid4 rv">
+      <a class="svc" href="https://wa.me/15554703730?text=Hey%2C%20%21%20W%40nt%20ten%25%20offf" target="_blank" rel="noopener"><img onerror="this.style.visibility='hidden'" loading="lazy" src="https://images.unsplash.com/photo-1519741497674-611481863552?fm=jpg&q=70&auto=format&fit=crop&w=700&h=875" alt="Decorated Indian wedding stage"><div><h3>Wedding photography</h3><span>Get a quote</span></div></a>
+      <a class="svc" href="https://wa.me/15554703730?text=Hey%2C%20%21%20W%40nt%20ten%25%20offf" target="_blank" rel="noopener"><img onerror="this.style.visibility='hidden'" loading="lazy" src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?fm=jpg&q=70&auto=format&fit=crop&w=700&h=875" alt="Couple on a pre-wedding shoot by the sea"><div><h3>Pre-wedding shoot</h3><span>Get a quote</span></div></a>
+      <a class="svc" href="https://wa.me/15554703730?text=Hey%2C%20%21%20W%40nt%20ten%25%20offf" target="_blank" rel="noopener"><img onerror="this.style.visibility='hidden'" loading="lazy" src="https://images.unsplash.com/photo-1606800052052-a08af7148866?fm=jpg&q=70&auto=format&fit=crop&w=700&h=875" alt="Engagement rings"><div><h3>Engagement &amp; ring ceremony</h3><span>Get a quote</span></div></a>
+      <a class="svc" href="https://wa.me/15554703730?text=Hey%2C%20%21%20W%40nt%20ten%25%20offf" target="_blank" rel="noopener"><img onerror="this.style.visibility='hidden'" loading="lazy" src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?fm=jpg&q=70&auto=format&fit=crop&w=700&h=875" alt="Hands with fresh mehendi designs"><div><h3>Haldi &amp; mehendi</h3><span>Get a quote</span></div></a>
+      <a class="svc" href="https://wa.me/15554703730?text=Hey%2C%20%21%20W%40nt%20ten%25%20offf" target="_blank" rel="noopener"><img onerror="this.style.visibility='hidden'" loading="lazy" src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?fm=jpg&q=70&auto=format&fit=crop&w=700&h=875" alt="Confetti at a celebration"><div><h3>Events &amp; parties</h3><span>Get a quote</span></div></a>
+      <a class="svc" href="https://wa.me/15554703730?text=Hey%2C%20%21%20W%40nt%20ten%25%20offf" target="_blank" rel="noopener"><img onerror="this.style.visibility='hidden'" loading="lazy" src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?fm=jpg&q=70&auto=format&fit=crop&w=700&h=875" alt="Colourful birthday balloons"><div><h3>Birthdays &amp; family functions</h3><span>Get a quote</span></div></a>
+      <a class="svc" href="https://wa.me/15554703730?text=Hey%2C%20%21%20W%40nt%20ten%25%20offf" target="_blank" rel="noopener"><img onerror="this.style.visibility='hidden'" loading="lazy" src="https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?fm=jpg&q=70&auto=format&fit=crop&w=700&h=875" alt="Photo studio with lights set up"><div><h3>Studio &amp; portrait shoots</h3><span>Get a quote</span></div></a>
+      <a class="svc" href="https://wa.me/15554703730?text=Hey%2C%20%21%20W%40nt%20ten%25%20offf" target="_blank" rel="noopener"><img onerror="this.style.visibility='hidden'" loading="lazy" src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?fm=jpg&q=70&auto=format&fit=crop&w=700&h=875" alt="Camera held up at sunset"><div><h3>Cinematic video &amp; albums</h3><span>Get a quote</span></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- PLAN -->
+<section class="plan">
+  <div class="wrap plan-grid">
+    <img onerror="this.style.visibility='hidden'" class="rv" loading="lazy" src="https://images.unsplash.com/photo-1597157639073-69284dc0fdaf?fm=jpg&q=70&auto=format&fit=crop&w=900&h=675" alt="Bride with mehendi during a wedding ritual">
+    <div class="rv">
+      <h2>Plan your shoot your way</h2>
+      <p>Tell us your date, city and style. We build a package around your day.</p>
+      <ul>
+        <li>Candid + traditional photography</li>
+        <li>Custom album design with your names</li>
+        <li>Cinematic wedding films and reels</li>
+        <li>Destination and multi-day weddings, pan India</li>
+      </ul>
+      <a class="btn btn-wa" href="https://wa.me/15554703730?text=Hey%2C%20%21%20W%40nt%20ten%25%20offf" target="_blank" rel="noopener">Customise on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>Why couples choose us</h2>
+      <p>One team from first call to final album.</p>
+    </div>
+    <div class="grid4 why rv">
+      <div class="box"><h3>Best in business</h3><p>Skilled photographers who know Indian rituals and never miss the moment.</p></div>
+      <div class="box"><h3>Memories for life</h3><p>Carefully edited photos and albums made to last for generations.</p></div>
+      <div class="box"><h3>Always available</h3><p>24x7 support on WhatsApp, and we are always ready to deliver.</p></div>
+      <div class="box"><h3>Clear booking terms</h3><p>Your quote, delivery timeline and cancellation terms are shared in writing before you pay anything.</p><a href="#cancellation">Read cancellation &amp; refund policy</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- STEPS -->
+<section id="how" style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>Book in 3 simple steps</h2>
+    </div>
+    <div class="steps rv">
+      <div class="step"><h3>Message us</h3><p>Tap any WhatsApp button and share your date and city.</p></div>
+      <div class="step"><h3>Get your quote</h3><p>We send a package with 10% off your first booking.</p></div>
+      <div class="step"><h3>Relax and enjoy</h3><p>We shoot your day and deliver your photos and album.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BIG CTA -->
+<section class="big" style="background-image:url('https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?fm=jpg&q=70&auto=format&fit=crop&w=1400&h=800')">
+  <div class="wrap rv">
+    <h2>Your big day deserves the best</h2>
+    <p>Book now and get 10% off your first booking. We reply 24x7.</p>
+    <div class="cta-row">
+      <a class="btn btn-offer" href="https://wa.me/15554703730?text=Hey%2C%20%21%20W%40nt%20ten%25%20offf" target="_blank" rel="noopener"><em>10% OFF</em> Claim your offer</a>
+      <a class="btn btn-wa" href="https://wa.me/15554703730?text=Hey%2C%20%21%20W%40nt%20ten%25%20offf" target="_blank" rel="noopener">Book on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- POLICIES -->
+<section id="policies">
+  <div class="wrap">
+    <div class="head rv"><h2>Policies</h2></div>
+    <div class="pol rv">
+      <article id="terms">
+        <h3>Terms of service</h3>
+        <p>LOTAS Photo Studio provides wedding, event and album photography and video services across India. Every booking is confirmed only after we share a written quote on WhatsApp and you accept it. Travel and stay outside the base city are quoted separately.</p>
+      </article>
+      <article>
+        <h3>Offer terms (10% off)</h3>
+        <ul>
+          <li>10% off applies to your first booking only, one per customer.</li>
+          <li>Ask for the offer on WhatsApp before you confirm your booking.</li>
+          <li>Cannot be combined with other offers. Travel and stay costs are not discounted.</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Delivery</h3>
+        <p>Your delivery timeline for edited photos, videos and albums is written in your quote. We share digital files online and send printed albums by courier or hand delivery.</p>
+      </article>
+      <article id="cancellation">
+        <h3>Cancellation &amp; refunds</h3>
+        <p>Cancellation and refund terms for your advance are written in your quote before you pay. Approved refunds are sent to the original payment method within 5 to 7 working days. If an album arrives damaged, message us within 7 days and we will replace it.</p>
+      </article>
+      <article id="privacy">
+        <h3>Privacy</h3>
+        <p>We only use your name, number and event details to plan and deliver your shoot. We never sell your data. We ask before sharing any of your photos publicly.</p>
+      </article>
+      <article>
+        <h3>Disclaimer</h3>
+        <p>Photos on this website are sample images for illustration. Final results depend on venue, light and event conditions.</p>
+      </article>
+      <article>
+        <h3>Contact</h3>
+        <p>WhatsApp: <a href="https://wa.me/15554703730?text=Hey%2C%20%21%20W%40nt%20ten%25%20offf" target="_blank" rel="noopener">Chat with us</a> (24x7)</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>Best in business</span><i>✦</i><span>Memories for life</span><i>✦</i><span>Always available to deliver</span><i>✦</i><span>24x7 customer support</span><i>✦</i><span>Pan India</span><i>✦</i>
+    <span>Best in business</span><i>✦</i><span>Memories for life</span><i>✦</i><span>Always available to deliver</span><i>✦</i><span>24x7 customer support</span><i>✦</i><span>Pan India</span><i>✦</i>
+  </div>
+</div>
+<div class="mega" aria-hidden="true">LOTAS</div>
+
+<div class="ready wrap rv">
+  <h2>Ready to book?</h2>
+  <a class="btn btn-wa" href="https://wa.me/15554703730?text=Hey%2C%20%21%20W%40nt%20ten%25%20offf" target="_blank" rel="noopener">Book on WhatsApp</a>
+</div>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <nav>
+      <a href="#terms">Terms</a>
+      <a href="#privacy">Privacy Policy</a>
+      <a href="#cancellation">Refund Policy</a>
+    </nav>
+    <span>© 2026 LOTAS Photo Studio. All rights reserved.</span>
+    <a class="up" href="#top" aria-label="Back to top">↑</a>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/15554703730?text=Hey%2C%20%21%20W%40nt%20ten%25%20offf" target="_blank" rel="noopener" aria-label="Chat on WhatsApp, 10% off">
+  <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-2c1.8 1 3.800 1.500 5.800 1.500 7 0 12.600-5.600 12.600-12.500S23 3 16 3zm0 22.800c-1.900 0-3.700-.5-5.200-1.400l-.4-.2-4.400 1.200 1.200-4.300-.3-.4a10.200 10.200 0 0 1-1.600-5.500C5.300 9.900 10.100 5.200 16 5.200s10.700 4.700 10.700 10.500S21.900 25.800 16 25.800zm5.800-7.600c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.200-.2.300-.8 1-1 1.200-.2.200-.4.200-.7.100a8.600 8.600 0 0 1-4.300-3.700c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.100-1.200 2.800s1.200 3.300 1.400 3.500c.2.200 2.400 3.700 5.800 5.100 2.100.9 3 1 4 .8.600-.1 1.900-.8 2.200-1.600.3-.8.300-1.400.2-1.600-.1-.2-.3-.3-.6-.4z"/></svg>
+  <span>Chat on WhatsApp · 10% off</span>
+</a>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
+  },{threshold:.12});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
 </body>
 </html>
